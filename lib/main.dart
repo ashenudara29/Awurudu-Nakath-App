@@ -62,7 +62,6 @@ class _SplashScreenState extends State<SplashScreen> {
     );
   }
 }
-// ─────────────────────────────────────────────────────────────────────────────
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
